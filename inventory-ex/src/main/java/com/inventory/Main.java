@@ -15,7 +15,7 @@ public class Main {
 
         while (true) {
 
-            System.out.println("\n===== INVENTORY MANAGEMENT SYSTEM =====");
+            System.out.println("\n===== IINVENTORY MANAGEMENT SYSTEM =====");
             System.out.println("1. Add Product");
             System.out.println("2. View Products");
             System.out.println("3. Update Product");
